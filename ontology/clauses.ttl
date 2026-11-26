@@ -1,0 +1,9 @@
+@prefix mathml: <https://hiltonroscoe.com/ns/gufo/mathml#> .
+@prefix cov: <https://hiltonroscoe.com/ns/gufo/coverage#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+
+<https://hiltonroscoe.com/ns/gufo/mathml#clauses> a owl:Ontology ;
+    dc:title "gUFO-MathML Core clause manifest"@en ;
+    rdfs:comment "Leaf-clause enumeration. Numbers and headings only. Encoding stopped on the Candidate Recommendation Snapshot of 24 June 2025, so this file has no leaves. Terms are https://hiltonroscoe.com/ns/gufo/coverage#. Not part of the reasoned ontology."@en .
