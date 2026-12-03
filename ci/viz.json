@@ -1,0 +1,6 @@
+{
+  "title": "gufo-mathml",
+  "modules": {
+    "foundational": "foundational.ttl"
+  }
+}
